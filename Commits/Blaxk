@@ -1,0 +1,3 @@
+P='thank_you_gang' 
+P=P+P
+print(P)
